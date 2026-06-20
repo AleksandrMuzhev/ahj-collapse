@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f5f5;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Collapse Widget */
+.collapse-container {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.collapse-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #f8f9fa;
+    cursor: pointer;
+    transition: background 0.2s;
+    user-select: none;
+}
+
+.collapse-header:hover {
+    background: #e9ecef;
+}
+
+.collapse-title {
+    font-weight: 500;
+    color: #333;
+}
+
+.collapse-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.collapse-icon.open {
+    transform: rotate(180deg);
+}
+
+.collapse-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+    padding: 0 20px;
+}
+
+.collapse-body.open {
+    max-height: 300px;
+    padding: 16px 20px;
+}
+
+.collapse-body p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
